@@ -78,5 +78,5 @@ House of Monkey is free software under the GNU LGPL, version 3 or later: [LICENS
 
 [license-badge]: https://img.shields.io/badge/license-LGPL--3.0--or--later-blue
 [platform-badge]: https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey
-[release-badge]: https://img.shields.io/github/v/release/DoesMonkeyReallyNeed/House_of_Monkey
+[release-badge]: https://img.shields.io/github/v/release/DoesMonkeyReallyNeed/House_of_Monkey?include_prereleases&label=release&color=brightgreen
 [release-link]: https://github.com/DoesMonkeyReallyNeed/House_of_Monkey/releases
