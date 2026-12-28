@@ -1,0 +1,55 @@
+STATES (01 = lowest energy; energy relative to rs_01, GFN2-xTB electronic, kJ/mol)
+  rs_01      0.0  A.B complex, B:2 facing A:2
+  rs_02      0.9  A.B complex, B:2 facing A:2
+  rs_03      3.0  A.B complex, B:2 facing A:2, rebuilt from the adduct
+  rs_04      4.9  A.B complex, B:2 facing A:2
+  int_01   -39.2  tetrahedral adduct at A:2            CNC(C)(O)Oc1ccccc1
+  pd_01    -65.7  amidation at A:2                     CNC(C)=O.Oc1ccccc1
+  pd_02    -14.6  loss of CN=C(C)O from int_01         CN=C(C)O.Oc1ccccc1
+  pd_03     11.9  loss of water from int_01            CN=C(C)Oc1ccccc1.O
+  pd_04     48.7  loss of C=C(O)NC from int_01         C=C(O)NC.Oc1ccccc1
+  pd_05     67.7  loss of water from int_01            C=C(NC)Oc1ccccc1.O
+
+PRODUCTS AND BYPRODUCTS ("guess" = found by the search, no reaction rule names it)
+  pd_01  known rule  byproduct: CNC(C)=O           -65.7 kJ/mol
+  pd_02  guess       byproduct: CN=C(C)O           -14.6 kJ/mol
+  pd_03  guess       byproduct: water              11.9 kJ/mol
+  pd_04  guess       byproduct: C=C(O)NC           48.7 kJ/mol
+  pd_05  guess       byproduct: water              67.7 kJ/mol
+
+SUGGESTED PATHS (accepted by the atom-direction survey)
+  1. rs_03 -> int_01 -> pd_01
+  2. rs_03 -> int_01 -> pd_03
+
+ACCEPTED STEPS
+  rs_03-int_01     direction 26 deg, H jump 2.3 A, survey peak 399
+  int_01-pd_01     direction 12 deg, H jump 2.3 A, survey peak 301
+  int_01-pd_03     direction 18 deg, H jump 2.3 A, survey peak 618
+
+SIDE BRANCHES
+  none
+
+REJECTED STEPS
+  rs-pd_01         4 bonds change at once (limit 3); not an elementary step
+  rs-pd_04         6 bonds change at once (limit 3); not an elementary step
+  rs-pd_02         6 bonds change at once (limit 3); not an elementary step
+  rs-pd_05         6 bonds change at once (limit 3); not an elementary step
+  rs-pd_03         6 bonds change at once (limit 3); not an elementary step
+  int_01-pd_04     pd_04 is pd_01 with one H in another place, and 114.3 kJ/mol less stable
+  int_01-pd_02     pd_02 is pd_01 with one H in another place, and 51.1 kJ/mol less stable
+  int_01-pd_05     pd_05 is pd_03 with one H in another place, and 55.9 kJ/mol less stable
+  (rs = any reactant complex)
+
+BRANCH POINTS
+  int_01 (tetrahedral adduct at A:2): branch point; open to pd_01, pd_03; 3 rejected
+
+CALCULATED STEPS ("TS confirmed" = 1 imaginary mode and it joins both states)
+  rs_03-int_01_try2    TS confirmed: TS at 107.0, barrier from rs_03 103.9 kJ/mol
+  int_01-pd_01         TS confirmed: TS at 73.1, barrier 112.4 kJ/mol
+      one start shape, and one end shape for each H atom that can move, were tried; a lower TS may exist
+  int_01-pd_03         TS confirmed: TS at 183.7, barrier 223.0 kJ/mol
+      one start shape, and one end shape for each H atom that can move, were tried; a lower TS may exist
+
+RESULT FOR EACH SUGGESTED PATH
+  1. rs_03 -> int_01 -> pd_01: complete, all TS confirmed; highest TS 107.0 kJ/mol in rs_03-int_01_try2
+  2. rs_03 -> int_01 -> pd_03: complete, all TS confirmed; highest TS 183.7 kJ/mol in int_01-pd_03

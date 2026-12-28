@@ -1,0 +1,20 @@
+! USER Sol(Ethanol) PARAM
+
+%molecule
+    AB "A+B.xyz"
+end
+
+%sol
+    Seed 42
+    Offset 0.0
+    Edge 30.0
+end
+
+%opt
+    MaxIter 2000
+    ForceTol 10.0
+end
+
+%md
+    Steps 500
+end

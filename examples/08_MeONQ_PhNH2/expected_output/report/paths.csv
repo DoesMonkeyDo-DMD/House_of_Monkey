@@ -1,0 +1,36 @@
+start,end,decision,reason,bond_changes,H_jump_A,direction_deg,survey_peak_kJ,edits
+rs_04,int_01,accepted,,3,2.3133262732519313,17.00719617656047,408.6837126923201,23-10=1 23-31=0 10-16=1 16-31=1
+rs_05,int_02,accepted,,3,2.4136514731339727,16.447205124264364,574.5972549198486,23-13=1 23-31=0 13-14=1 14-31=1
+rs,int_03,rejected,H must jump between atoms 4.5 A apart (limit 3.5); needs a proton shuttle such as solvent or a second amine,3,4.477082010061059,0.0,,23-13=1 23-30=0 13-14=1 14-9=2 9-18=1 18-30=1
+rs_08,int_04,accepted,,3,2.3216588699463956,19.47342801261745,281.7402904435585,23-9=1 23-31=0 9-18=1 18-31=1
+rs,pd_02,rejected,6 bonds change at once (limit 3); not an elementary step,6,,,,
+rs,pd_01,rejected,4 bonds change at once (limit 3); not an elementary step,4,,,,
+rs,pd_03,rejected,6 bonds change at once (limit 3); not an elementary step,6,,,,
+rs,pd_05,rejected,6 bonds change at once (limit 3); not an elementary step,6,,,,
+rs,pd_04,rejected,6 bonds change at once (limit 3); not an elementary step,6,,,,
+int_01,int_02,rejected,4 bonds change at once (limit 3); not an elementary step,4,,,,
+int_01,int_03,rejected,4 bonds change at once (limit 3); not an elementary step,4,,,,
+int_01,int_04,rejected,4 bonds change at once (limit 3); not an elementary step,4,,,,
+int_01,pd_02,accepted,,3,2.3130296809222464,22.847228932189015,561.2035958250635,16-31=1 10-16=0 10-23=2 23-31=0
+int_01,pd_01,rejected,5 bonds change at once (limit 3); not an elementary step,5,,,,
+int_01,pd_03,rejected,7 bonds change at once (limit 3); not an elementary step,7,,,,
+int_01,pd_05,rejected,7 bonds change at once (limit 3); not an elementary step,7,,,,
+int_01,pd_04,rejected,7 bonds change at once (limit 3); not an elementary step,7,,,,
+int_02,int_03,accepted,,2,2.3766245525332392,22.174762249882814,378.3890519866545,18-31=1 9-14=2 9-18=1 14-31=0
+int_02,int_04,rejected,4 bonds change at once (limit 3); not an elementary step,4,,,,
+int_02,pd_02,rejected,7 bonds change at once (limit 3); not an elementary step,7,,,,
+int_02,pd_01,accepted,,3,2.477610903019512,18.416192355183593,635.7480579460098,17-31=1 13-14=2 13-17=0 14-31=0
+int_02,pd_03,rejected,7 bonds change at once (limit 3); not an elementary step,7,,,,
+int_02,pd_05,rejected,"pd_05 is pd_01 with one H in another place, and 53.0 kJ/mol less stable",3,2.3763880485440376,18.015866243280477,672.2877537018212,17-30=1 13-17=0 13-23=2 23-30=0
+int_02,pd_04,rejected,5 bonds change at once (limit 3); not an elementary step,5,,,,
+int_03,int_04,accepted,,2,0.0,23.618994533329424,547.8419338104723,9-23=1 9-14=1 13-14=2 13-23=0
+int_03,pd_02,rejected,7 bonds change at once (limit 3); not an elementary step,7,,,,
+int_03,pd_01,rejected,H must jump between atoms 4.7 A apart (limit 3.5); needs a proton shuttle such as solvent or a second amine,3,4.708719469626096,0.0,,17-31=1 9-14=1 9-18=2 13-14=2 13-17=0 18-31=0
+int_03,pd_03,rejected,5 bonds change at once (limit 3); not an elementary step,5,,,,
+int_03,pd_05,rejected,5 bonds change at once (limit 3); not an elementary step,5,,,,
+int_03,pd_04,rejected,"pd_04 is pd_01 with one H in another place, and 28.9 kJ/mol less stable",3,2.3323590870703623,18.894891854722594,910.3721678981092,17-30=1 13-17=0 13-23=2 23-30=0
+int_04,pd_02,rejected,7 bonds change at once (limit 3); not an elementary step,7,,,,
+int_04,pd_01,rejected,5 bonds change at once (limit 3); not an elementary step,5,,,,
+int_04,pd_03,accepted,,3,2.3190313780048606,24.26442500423426,700.4711620874878,18-31=1 9-18=0 9-23=2 23-31=0
+int_04,pd_05,rejected,7 bonds change at once (limit 3); not an elementary step,7,,,,
+int_04,pd_04,rejected,5 bonds change at once (limit 3); not an elementary step,5,,,,

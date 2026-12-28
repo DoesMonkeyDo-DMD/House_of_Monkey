@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use House of Monkey, please cite it as below.
+title: House of Monkey
+type: software
+version: "1.0"
+date-released: 2026-12-29
+license: LGPL-3.0-or-later
+authors:
+  - family-names: Thongyu
+    given-names: Ananda
+    affiliation: Suranaree University of Technology
+    orcid: https://orcid.org/0009-0006-8827-287X

@@ -1,0 +1,109 @@
+STATES (01 = lowest energy; energy relative to rs_01, GFN2-xTB electronic, kJ/mol)
+  rs_01      0.0  A.B complex, B:1 facing A:10
+  rs_02      0.1  A.B complex, B:1 facing A:10
+  rs_03      3.7  A.B complex, B:1 facing A:10, rebuilt from the adduct
+  rs_04      4.8  A.B complex, B:1 facing A:10, rebuilt from the adduct
+  rs_05      6.0  A.B complex, B:1 facing A:13, rebuilt from the adduct
+  rs_06      9.5  A.B complex, B:1 facing A:13
+  rs_07     12.1  A.B complex, B:1 facing A:9
+  rs_08     12.1  A.B complex, B:1 facing A:9, rebuilt from the adduct
+  rs_09     12.6  A.B complex, B:1 facing A:9
+  rs_10     12.7  A.B complex, B:1 facing A:9
+  rs_11     13.3  A.B complex, B:1 facing A:13, rebuilt from the adduct
+  rs_12     14.6  A.B complex, B:1 facing A:9, rebuilt from the adduct
+  rs_13     16.3  A.B complex, B:1 facing A:10, rebuilt from the adduct
+  rs_14     31.7  A.B complex, B:1 facing A:13, rebuilt from the adduct
+  int_01   -58.4  tetrahedral adduct at A:10           COC1=CC(=O)c2ccccc2C1(O)Nc1ccccc1
+  int_02   -42.5  keto adduct at A:13                  COC1(Nc2ccccc2)CC(=O)c2ccccc2C1=O
+  int_03   -24.7  enol adduct at A:13                  COC1(Nc2ccccc2)C=C(O)c2ccccc2C1=O
+  int_04   -21.2  tetrahedral adduct at A:9            COC1=CC(O)(Nc2ccccc2)c2ccccc2C1=O
+  pd_01    -23.8  vinylogous_substitution at A:13      CO.O=C1C=C(Nc2ccccc2)C(=O)c2ccccc21
+  pd_02    -11.0  imine_condensation at A:10           COC1=CC(=O)c2ccccc2C1=Nc1ccccc1.O
+  pd_03      2.8  imine_condensation at A:9            COC1=CC(=Nc2ccccc2)c2ccccc2C1=O.O
+  pd_04      5.1  loss of methanol from int_03         CO.O=C1C(=Nc2ccccc2)C=C(O)c2ccccc21
+  pd_05     29.2  loss of methanol from int_02         CO.O=C1CC(=Nc2ccccc2)C(=O)c2ccccc21
+
+PRODUCTS AND BYPRODUCTS ("guess" = found by the search, no reaction rule names it)
+  pd_01  known rule  byproduct: methanol           -23.8 kJ/mol
+  pd_02  known rule  byproduct: water              -11.0 kJ/mol
+  pd_03  known rule  byproduct: water              2.8 kJ/mol
+  pd_04  guess       byproduct: methanol           5.1 kJ/mol
+  pd_05  guess       byproduct: methanol           29.2 kJ/mol
+
+SUGGESTED PATHS (accepted by the atom-direction survey)
+  1. rs_04 -> int_01 -> pd_02
+  2. rs_05 -> int_02 -> int_03 -> int_04 -> pd_03
+  3. rs_05 -> int_02 -> pd_01
+  4. rs_08 -> int_04 -> int_03 -> int_02 -> pd_01
+  5. rs_08 -> int_04 -> pd_03
+
+ACCEPTED STEPS
+  rs_04-int_01     direction 17 deg, H jump 2.3 A, survey peak 409
+  rs_05-int_02     direction 16 deg, H jump 2.4 A, survey peak 575
+  rs_08-int_04     direction 19 deg, H jump 2.3 A, survey peak 282
+  int_01-pd_02     direction 23 deg, H jump 2.3 A, survey peak 561
+  int_02-int_03    direction 22 deg, H jump 2.4 A, survey peak 378
+  int_02-pd_01     direction 18 deg, H jump 2.5 A, survey peak 636
+  int_03-int_04    direction 24 deg, H jump 0.0 A, survey peak 548
+  int_04-pd_03     direction 24 deg, H jump 2.3 A, survey peak 700
+
+SIDE BRANCHES
+  none
+
+REJECTED STEPS
+  rs-int_03        H must jump between atoms 4.5 A apart (limit 3.5); needs a proton shuttle such as solvent or a second amine
+  rs-pd_02         6 bonds change at once (limit 3); not an elementary step
+  rs-pd_01         4 bonds change at once (limit 3); not an elementary step
+  rs-pd_03         6 bonds change at once (limit 3); not an elementary step
+  rs-pd_05         6 bonds change at once (limit 3); not an elementary step
+  rs-pd_04         6 bonds change at once (limit 3); not an elementary step
+  int_01-int_02    4 bonds change at once (limit 3); not an elementary step
+  int_01-int_03    4 bonds change at once (limit 3); not an elementary step
+  int_01-int_04    4 bonds change at once (limit 3); not an elementary step
+  int_01-pd_01     5 bonds change at once (limit 3); not an elementary step
+  int_01-pd_03     7 bonds change at once (limit 3); not an elementary step
+  int_01-pd_05     7 bonds change at once (limit 3); not an elementary step
+  int_01-pd_04     7 bonds change at once (limit 3); not an elementary step
+  int_02-int_04    4 bonds change at once (limit 3); not an elementary step
+  int_02-pd_02     7 bonds change at once (limit 3); not an elementary step
+  int_02-pd_03     7 bonds change at once (limit 3); not an elementary step
+  int_02-pd_05     pd_05 is pd_01 with one H in another place, and 53.0 kJ/mol less stable
+  int_02-pd_04     5 bonds change at once (limit 3); not an elementary step
+  int_03-pd_02     7 bonds change at once (limit 3); not an elementary step
+  int_03-pd_01     H must jump between atoms 4.7 A apart (limit 3.5); needs a proton shuttle such as solvent or a second amine
+  int_03-pd_03     5 bonds change at once (limit 3); not an elementary step
+  int_03-pd_05     5 bonds change at once (limit 3); not an elementary step
+  int_03-pd_04     pd_04 is pd_01 with one H in another place, and 28.9 kJ/mol less stable
+  int_04-pd_02     7 bonds change at once (limit 3); not an elementary step
+  int_04-pd_01     5 bonds change at once (limit 3); not an elementary step
+  int_04-pd_05     7 bonds change at once (limit 3); not an elementary step
+  int_04-pd_04     5 bonds change at once (limit 3); not an elementary step
+  (rs = any reactant complex)
+
+BRANCH POINTS
+  int_01 (tetrahedral adduct at A:10): one way out; open to pd_02; 7 rejected
+  int_02 (keto adduct at A:13): branch point; open to int_03, pd_01; 6 rejected
+  int_03 (enol adduct at A:13): branch point; open to int_02, int_04; 6 rejected
+  int_04 (tetrahedral adduct at A:9): branch point; open to int_03, pd_03; 6 rejected
+
+CALCULATED STEPS ("TS confirmed" = 1 imaginary mode and it joins both states)
+  rs_04-int_01         TS confirmed: TS at 116.0, barrier from rs_04 111.3 kJ/mol
+  rs_05-int_02         another_step: This TS leads to another structure 267.6 kJ/mol below it, not to rs_05 or int_02 (compared with rs_05: formed C4-C13, C10-N23, C14-H30, broken C4-C10, N23-H30; compared with int_02: formed C4-C13, C10-N23, broken C4-C10, C13-N23). The reaction has more than one step, and each step needs its own TS.
+  rs_08-int_04         TS confirmed: TS at 139.7, barrier from rs_08 127.6 kJ/mol
+  int_01-pd_02         TS confirmed: TS at 164.9, barrier 223.2 kJ/mol
+      one start shape, and one end shape for each H atom that can move, were tried; a lower TS may exist
+  int_02-int_03        TS confirmed: TS at 217.5, barrier 260.0 kJ/mol
+      one start shape, and one end shape for each H atom that can move, were tried; a lower TS may exist
+  int_02-pd_01         TS confirmed: TS at 239.1, barrier 281.5 kJ/mol
+      one start shape, and one end shape for each H atom that can move, were tried; a lower TS may exist
+  int_03-int_04        TS confirmed: TS at 127.5, barrier 152.2 kJ/mol
+      one start shape, and one end shape for each H atom that can move, were tried; a lower TS may exist
+  int_04-pd_03         TS confirmed: TS at 161.8, barrier 183.0 kJ/mol
+      one start shape, and one end shape for each H atom that can move, were tried; a lower TS may exist
+
+RESULT FOR EACH SUGGESTED PATH
+  1. rs_04 -> int_01 -> pd_02: complete, all TS confirmed; highest TS 164.9 kJ/mol in int_01-pd_02
+  2. rs_05 -> int_02 -> int_03 -> int_04 -> pd_03: incomplete, no TS for rs_05-int_02
+  3. rs_05 -> int_02 -> pd_01: incomplete, no TS for rs_05-int_02
+  4. rs_08 -> int_04 -> int_03 -> int_02 -> pd_01: complete, all TS confirmed; highest TS 239.1 kJ/mol in int_02-pd_01
+  5. rs_08 -> int_04 -> pd_03: complete, all TS confirmed; highest TS 161.8 kJ/mol in int_04-pd_03

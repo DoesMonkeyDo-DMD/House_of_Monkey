@@ -1,0 +1,17 @@
+neb,start,end,decision,status,reason,start_kJ,end_kJ,ts_kJ,barrier_kJ,reverse_kJ,imaginary_cm1,edits
+int_01-pd_02,int_01,pd_02,accepted,confirmed,,-58.35,-11.03,164.88,223.23,175.90,-1115.64,16-31=1 10-16=0 10-23=2 23-31=0
+int_02-int_03,int_02,int_03,accepted,confirmed,,-42.47,-27.37,217.51,259.98,244.87,-2082.76,18-31=1 9-14=2 9-18=1 14-31=0
+int_02-int_03_try2,int_02,int_03,accepted,confirmed,,-42.47,-14.18,268.33,310.81,282.51,-1326.32,18-15=1 9-14=2 9-18=1 14-15=0
+int_02-pd_01,int_02,pd_01,accepted,confirmed,,-42.47,162.89,239.06,281.54,76.17,-1691.66,17-31=1 13-14=2 13-17=0 14-31=0
+int_02-pd_01_try2,int_02,pd_01,accepted,another_step,"This TS leads to another structure 250.7 kJ/mol below it, not to int_02 or pd_01 (compared with int_02: formed C4-C13, C10-O17, broken C4-C10, C13-O17; compared with pd_01: formed C4-C13, C14-H15, C10-O17, broken C4-C10, H15-O17). The reaction has more than one step, and each step needs its own TS.",-42.47,15.16,156.09,198.55,140.83,,17-15=1 13-14=2 13-17=0 14-15=0
+int_03-int_04,int_03,int_04,accepted,confirmed,,-24.74,-24.81,127.50,152.23,152.31,-132.63,9-23=1 9-14=1 13-14=2 13-23=0
+int_04-pd_03,int_04,pd_03,accepted,confirmed,,-21.22,3.91,161.79,183.01,157.88,-308.48,18-31=1 9-18=0 9-23=2 23-31=0
+rs_03-int_01,rs_03,int_01,accepted,confirmed,,3.66,-48.23,117.68,114.02,165.91,-1571.89,23-10=1 23-31=0 10-16=1 16-31=1
+rs_04-int_01,rs_04,int_01,accepted,confirmed,,4.77,-42.60,116.04,111.28,158.64,-1514.35,23-10=1 23-31=0 10-16=1 16-31=1
+rs_05-int_02,rs_05,int_02,accepted,another_step,"This TS leads to another structure 267.6 kJ/mol below it, not to rs_05 or int_02 (compared with rs_05: formed C4-C13, C10-N23, C14-H30, broken C4-C10, N23-H30; compared with int_02: formed C4-C13, C10-N23, broken C4-C10, C13-N23). The reaction has more than one step, and each step needs its own TS.",6.00,-35.46,192.42,186.49,227.85,,23-13=1 23-30=0 13-14=1 14-30=1
+rs_07-int_04,rs_07,int_04,accepted,confirmed,,12.10,-18.27,139.79,127.69,158.06,-1626.50,23-9=1 23-31=0 9-18=1 18-31=1
+rs_08-int_04,rs_08,int_04,accepted,confirmed,,12.11,-18.59,139.75,127.63,158.33,-1622.34,23-9=1 23-30=0 9-18=1 18-30=1
+rs_11-int_02,rs_11,int_02,accepted,another_step,"peak image has no partly formed or broken bond, so it is not the reaction TS; This TS leads to another structure 104.9 kJ/mol below it, not to rs_11 or int_02 (compared with rs_11: formed H20-N23, C14-H31, broken C19-H20, N23-H31; compared with int_02: formed H20-N23, broken C19-H20, C13-N23). The reaction has more than one step, and each step needs its own TS.",13.34,-42.47,,,,,23-13=1 23-31=0 13-14=1 14-31=1
+rs_12-int_04,rs_12,int_04,accepted,confirmed,,14.56,-17.80,139.79,125.23,157.59,-1624.81,23-9=1 23-31=0 9-18=1 18-31=1
+rs_13-int_01,rs_13,int_01,accepted,confirmed,,16.29,-58.13,175.20,158.91,233.32,-150.44,23-10=1 23-30=0 10-16=1 16-30=1
+rs_14-int_02,rs_14,int_02,accepted,no_TS,"peak image has no partly formed or broken bond, so it is not the reaction TS; Optimization did not converge in 200 steps",31.70,-41.41,,,,,23-13=1 23-30=0 13-14=1 14-30=1

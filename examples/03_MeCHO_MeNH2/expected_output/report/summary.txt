@@ -1,0 +1,40 @@
+STATES (01 = lowest energy; energy relative to rs_01, GFN2-xTB electronic, kJ/mol)
+  rs_01      0.0  A.B complex, B:2 facing A:2
+  rs_02      0.0  A.B complex, B:2 facing A:2
+  rs_03      0.2  A.B complex, B:2 facing A:2
+  rs_04      4.3  A.B complex, B:2 facing A:2, rebuilt from the adduct
+  rs_05      6.3  A.B complex, B:2 facing A:2, rebuilt from the adduct
+  int_01   -99.8  tetrahedral adduct at A:2            CNC(C)O
+  pd_01    -43.7  imine_condensation at A:2            CC=NC.O
+  pd_02     -5.7  loss of water from int_01            C=CNC.O
+
+PRODUCTS AND BYPRODUCTS ("guess" = found by the search, no reaction rule names it)
+  pd_01  known rule  byproduct: water              -43.7 kJ/mol
+  pd_02  guess       byproduct: water              -5.7 kJ/mol
+
+SUGGESTED PATHS (accepted by the atom-direction survey)
+  1. rs_05 -> int_01 -> pd_01
+
+ACCEPTED STEPS
+  rs_05-int_01     direction 24 deg, H jump 2.3 A, survey peak 431
+  int_01-pd_01     direction 17 deg, H jump 2.3 A, survey peak 478
+
+SIDE BRANCHES
+  none
+
+REJECTED STEPS
+  rs-pd_01         6 bonds change at once (limit 3); not an elementary step
+  rs-pd_02         6 bonds change at once (limit 3); not an elementary step
+  int_01-pd_02     pd_02 is pd_01 with one H in another place, and 38.0 kJ/mol less stable
+  (rs = any reactant complex)
+
+BRANCH POINTS
+  int_01 (tetrahedral adduct at A:2): one way out; open to pd_01; 1 rejected
+
+CALCULATED STEPS ("TS confirmed" = 1 imaginary mode and it joins both states)
+  rs_05-int_01         TS confirmed: TS at 60.5, barrier from rs_05 54.2 kJ/mol
+  int_01-pd_01         TS confirmed: TS at 141.7, barrier 241.5 kJ/mol
+      one start shape, and one end shape for each H atom that can move, were tried; a lower TS may exist
+
+RESULT FOR EACH SUGGESTED PATH
+  1. rs_05 -> int_01 -> pd_01: complete, all TS confirmed; highest TS 141.7 kJ/mol in int_01-pd_01

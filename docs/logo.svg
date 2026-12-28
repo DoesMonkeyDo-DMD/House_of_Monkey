@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img" aria-label="Cartoon monkey thinking about A + B">
+  <rect width="480" height="400" rx="36" fill="#ffe9a8"/>
+  <!-- thought bubble -->
+  <g fill="#ffffff" stroke="#3b2417" stroke-width="5">
+    <rect x="272" y="24" width="184" height="82" rx="38"/>
+    <circle cx="318" cy="124" r="10"/>
+    <circle cx="300" cy="146" r="6"/>
+  </g>
+  <text x="364" y="75" font-family="Verdana, Arial, sans-serif" font-size="27" font-weight="bold" text-anchor="middle" fill="#3b2417">A + B = ?</text>
+  <g stroke="#3b2417" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- body -->
+    <path d="M92 400 C92 330 140 306 200 306 C260 306 308 330 308 400 Z" fill="#8a5a3b"/>
+    <!-- ears -->
+    <circle cx="82" cy="212" r="40" fill="#8a5a3b"/><circle cx="82" cy="212" r="21" fill="#f3c9a0"/>
+    <circle cx="318" cy="212" r="40" fill="#8a5a3b"/><circle cx="318" cy="212" r="21" fill="#f3c9a0"/>
+    <!-- head and hair -->
+    <path d="M182 100 C170 78 178 62 192 58 C190 72 198 78 204 82 C208 70 218 64 230 66 C220 76 222 90 218 100 Z" fill="#8a5a3b"/>
+    <ellipse cx="200" cy="208" rx="116" ry="114" fill="#8a5a3b"/>
+    <!-- face -->
+    <path d="M200 160 C176 128 112 142 116 196 C118 222 130 232 126 254 C122 300 160 316 200 316 C240 316 278 300 274 254 C270 232 282 222 284 196 C288 142 224 128 200 160 Z" fill="#f3c9a0"/>
+    <!-- eyes, looking at the bubble -->
+    <circle cx="160" cy="196" r="27" fill="#ffffff"/><circle cx="240" cy="196" r="27" fill="#ffffff"/>
+    <!-- eyebrows -->
+    <path d="M134 158 Q156 146 178 160" fill="none"/><path d="M222 146 Q246 128 268 146" fill="none"/>
+    <!-- mouth -->
+    <path d="M160 272 Q200 262 244 282" fill="none"/>
+  </g>
+  <g fill="#3b2417">
+    <circle cx="170" cy="186" r="11"/><circle cx="250" cy="186" r="11"/>
+    <ellipse cx="190" cy="236" rx="5" ry="7"/><ellipse cx="210" cy="236" rx="5" ry="7"/>
+  </g>
+  <g fill="#ffffff"><circle cx="174" cy="182" r="4"/><circle cx="254" cy="182" r="4"/></g>
+  <!-- flask -->
+  <g stroke="#3b2417" stroke-width="6" stroke-linejoin="round">
+    <path d="M372 252 L372 292 L334 362 Q328 380 348 380 L432 380 Q452 380 446 362 L408 292 L408 252 Z" fill="#ffffff"/>
+    <path d="M352 330 L334 362 Q328 380 348 380 L432 380 Q452 380 446 362 L428 330 Z" fill="#57c26b"/>
+    <path d="M364 252 L416 252" stroke-linecap="round"/>
+  </g>
+  <g fill="#ffffff"><circle cx="372" cy="356" r="7"/><circle cx="402" cy="348" r="5"/><circle cx="412" cy="366" r="6"/></g>
+  <g fill="none" stroke="#57c26b" stroke-width="5"><circle cx="390" cy="226" r="8"/><circle cx="408" cy="204" r="5"/></g>
+</svg>

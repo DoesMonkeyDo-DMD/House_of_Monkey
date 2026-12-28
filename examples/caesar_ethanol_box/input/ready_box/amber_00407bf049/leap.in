@@ -1,0 +1,13 @@
+source leaprc.gaff
+loadamberparams LGA.frcmod
+LGA = loadmol2 LGA.mol2
+loadamberparams LGB.frcmod
+LGB = loadmol2 LGB.mol2
+loadamberparams SLV.frcmod
+SLV = loadmol2 SLV.mol2
+solvent = loadpdb solvent.pdb
+sys = combine { LGA LGB solvent }
+set sys box { 30.000000 30.000000 30.000000 }
+check sys
+saveamberparm sys system.prmtop system.inpcrd
+quit

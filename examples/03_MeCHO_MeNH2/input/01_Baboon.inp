@@ -1,0 +1,46 @@
+# acetaldehyde + methylamine: imine + water
+# A.B shapes, C.D products, then one CI-NEB for each accepted step.
+! REACTIONS ENDPOINTS MECHANISM GFN2-xTB ALPB(ethanol)
+
+%molecule
+    A "A.xyz"
+    B "B.xyz"
+end
+
+%pal
+    nprocs 8         # processor cores
+end
+
+%reactions
+    Mode "plausible"
+    Top 3
+end
+
+%endpoints
+    Starts 40
+    ReactantTop 3
+    HydrogenVariants 1
+    RequireRelaxedNac false
+end
+
+%mechanism
+    Run "accepted"
+    Poses 3
+    Tries 3
+    TimeLimit 120        # minutes
+end
+
+%neb
+    Images 9
+    MaxImages 21
+    MaxIter 700
+end
+
+%optimization
+    InitialHessian true
+    Shortlist 3
+end
+
+%output
+    Directory "Baboon_runs"
+end

@@ -1,0 +1,2 @@
+DYNAMICS exit 0 after 35 s
+DONE

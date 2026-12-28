@@ -1,0 +1,51 @@
+{
+  "packed_sha256": "44f0483c65c51a2a18f20b03f2cb2577eecb47e099e4de8ced985be3dcd9f2cb",
+  "amber_sha256": {
+    "system.prmtop": "5d49ea5d4d3750017a453fad1e96762a73b942489b8513641e3314a9e4a7a655",
+    "system.inpcrd": "2d89b1c6bea287a0366d997a3292c0ad35bc9b8247428875fd488af3208cfe4f"
+  },
+  "forcefield": "GAFF",
+  "charges": "AM1-BCC",
+  "charge_corrections": {
+    "LGA": {
+      "raw_sum_e": -0.0009990000000000554,
+      "per_atom_adjustment_e": 9.081818181818686e-05
+    },
+    "LGB": {
+      "raw_sum_e": -5.551115123125783e-17,
+      "per_atom_adjustment_e": 9.25185853854297e-18
+    },
+    "SLV": {
+      "raw_sum_e": 1.0000000001952891e-06,
+      "per_atom_adjustment_e": -1.111111111328099e-07
+    }
+  },
+  "formal_charges": [
+    0,
+    0
+  ],
+  "double_bonds": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "solvent": "Ethanol",
+  "solvent_charges_e": [
+    -0.1361001111,
+    0.1263998889,
+    -0.5998001111,
+    0.0423668889,
+    0.0423668889,
+    0.0423668889,
+    0.0431998889,
+    0.0431998889,
+    0.3959998889
+  ],
+  "solvent_forcefield": "GAFF",
+  "solvent_charge_model": "AM1-BCC"
+}

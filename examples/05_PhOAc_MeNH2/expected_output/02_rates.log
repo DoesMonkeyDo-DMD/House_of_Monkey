@@ -1,0 +1,32 @@
+=== int_01-pd_01: done
+TS: 1 imaginary mode, -110.3 cm-1; moved 0.27 A from the guess
+RS: minimum, 113.8 kJ/mol below the TS
+PD: minimum, 141.1 kJ/mol below the TS
+Barrier 113.8 forward, 141.1 reverse, reaction -27.3 kJ/mol (electronic)
+Written to 05_PhOAc_MeNH2/Baboon_runs/20261228_122220_620466/rates/int_01-pd_01
+=== int_01-pd_03: done
+TS: 1 imaginary mode, -613.3 cm-1; moved 0.01 A from the guess
+PD: minimum, 179.1 kJ/mol below the TS
+RS: minimum, 223.2 kJ/mol below the TS
+Barrier 223.2 forward, 179.1 reverse, reaction 44.0 kJ/mol (electronic)
+Written to 05_PhOAc_MeNH2/Baboon_runs/20261228_122220_620466/rates/int_01-pd_03
+=== rs_03-int_01: done
+TS: 1 imaginary mode, -1572.5 cm-1; moved 0.01 A from the guess
+RS: minimum, 107.2 kJ/mol below the TS
+PD: minimum, 146.0 kJ/mol below the TS
+Barrier 107.2 forward, 146.0 reverse, reaction -38.7 kJ/mol (electronic)
+Written to 05_PhOAc_MeNH2/Baboon_runs/20261228_122220_620466/rates/rs_03-int_01
+=== rs_03-int_01_try2: done
+TS: 1 imaginary mode, -1573.1 cm-1; moved 0.00 A from the guess
+RS: minimum, 107.2 kJ/mol below the TS
+PD: minimum, 140.8 kJ/mol below the TS
+Barrier 107.2 forward, 140.8 reverse, reaction -33.6 kJ/mol (electronic)
+Written to 05_PhOAc_MeNH2/Baboon_runs/20261228_122220_620466/rates/rs_03-int_01_try2
+=== rs_03-int_01_try3: done
+TS: 1 imaginary mode, -1573.5 cm-1; moved 0.07 A from the guess
+RS: minimum, 108.1 kJ/mol below the TS
+PD: minimum, 140.8 kJ/mol below the TS
+Barrier 108.1 forward, 140.8 reverse, reaction -32.7 kJ/mol (electronic)
+Written to 05_PhOAc_MeNH2/Baboon_runs/20261228_122220_620466/rates/rs_03-int_01_try3
+
+5 of 5 steps have rates, in 05_PhOAc_MeNH2/Baboon_runs/20261228_122220_620466/rates

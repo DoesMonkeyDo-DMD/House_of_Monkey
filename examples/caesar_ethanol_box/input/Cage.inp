@@ -1,0 +1,10 @@
+# methyl vinyl ketone + methanethiol in a small box of ethanol. PARAM needs AmberTools.
+! USER Sol(Ethanol) PARAM
+
+%molecule
+    AB "A+B.xyz"
+end
+
+%sol
+    Edge 30          # angstrom
+end

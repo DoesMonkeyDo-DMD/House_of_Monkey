@@ -1,0 +1,10 @@
+state,energy_kJ,total_energy_kJ,name,SMILES,byproduct,source
+rs_01,0.00,-60576.3977,"A.B complex, B:2 facing A:3",,,
+rs_02,0.15,-60576.2486,"A.B complex, B:2 facing A:3",,,
+rs_03,2.01,-60574.3860,"A.B complex, B:2 facing A:3, rebuilt from the adduct",,,
+rs_04,2.40,-60574.0019,"A.B complex, B:2 facing A:1",,,
+rs_05,2.45,-60573.9484,"A.B complex, B:2 facing A:1",,,
+int_01,-76.47,-60652.8705,enol adduct at A:1,CSCC=C(C)O,,known rule
+pd_01,-102.53,-60678.9284,conjugate_addition at A:1,CSCCC(C)=O,,known rule
+pd_02,-48.60,-60625.0011,carbonyl_addition at A:3,C=CC(C)(O)SC,,known rule
+pd_03,62.72,-60513.6794,loss of water from pd_02,C=CC(=C)SC.O,water,guess

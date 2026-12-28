@@ -1,0 +1,154 @@
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║ 1. HEADER AND PROGRAM INFORMATION                                          ║
+║                                                                            ║
+║                                 Anan_HSTS                                  ║
+║       Harmonic Transition-State Theory and Molecular Thermodynamics        ║
+║                                                                            ║
+║            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠿⣿⣷⣶⣶⣦⣤⣄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢻⣿⣿⣿⣿⣿⣿⣿⣷⣦⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣦⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⠀⣀⣀⡀⠀⣠⣤⣶⣦⣤⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⠼⣿⣿⣧⣼⣿⣿⣿⣿⣿⣿⣿⣷⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⣾⣿⢻⣿⢻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣄⠀⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⣿⣿⢸⣿⢸⣿⢹⡟⣿⣿⣿⣿⣿⣿⣿⣿⡄⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⣿⣿⢸⣿⢸⣿⢸⡇⣿⣿⣿⣿⣿⣿⣿⣿⣷⠀⠀⠀⠀⠀⠀⠀⠀⢝⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⣿⡿⢸⡇⢸⣿⢸⡇⢻⣿⣿⣿⣿⣿⣿⣿⡏⢠⣦⠀⠀⠀⠀⠀⠀⠀⠀⠈⣉⠛⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣇⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⣿⣇⢸⡇⢸⣿⢸⡇⢸⡿⠋⣼⡿⠛⠻⣿⣿⣿⣿⡆⠀⠀⠀⠀⠀⠀⠀⠀⠹⣷⣬⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡆⠀            ║
+║            ⠀⠀⠀⠀⠼⢉⣿⠈⣷⣸⡏⢸⡇⠀⠇⠀⠁⠐⠒⠦⠀⢀⣺⣿⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀            ║
+║            ⠀⠀⠘⢆⠀⠘⠿⢦⡈⠉⣠⡾⠀⠀⠀⠀⢀⡠⠤⠶⠻⠿⣿⣟⠻⠀⠀⠀⠀⠀⠀⠀⢠⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇            ║
+║            ⣆⠀⣀⡀⠑⢤⡀⠈⢿⣿⣿⠀⠀⠀⠀⠀⠀⠀⡦⢸⠇⢾⣿⡏⠀⠀⢀⡴⠶⠶⠶⣄⠈⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧            ║
+║            ⠀⠀⠀⠀⠀⠀⠁⠀⠐⢿⣿⠦⠀⠀⠒⠾⠿⠬⠴⠏⠀⠸⣿⠁⠀⠀⡞⠀⢠⣤⡄⢹⡆⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿            ║
+║            ⠀⠀⠀⠀⠀⠀⠀⠀⢰⣿⣿⣴⣶⣤⣀⠀⠀⢭⣙⣒⠶⣤⣹⠀⠀⢀⣁⠀⢸⣿⡟⣸⠁⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿            ║
+║            ⠀⠀⠀⠀⠀⠀⠀⠀⣼⣿⣿⣿⣿⣿⣿⣿⣷⣶⣾⣿⣿⣿⣿⣧⠀⣸⠋⠀⢸⡏⠘⠁⠀⠺⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿            ║
+║            ⠀⠀⠀⠀⠀⠀⠀⢠⣿⣿⣿⣌⠻⣿⣿⣯⡛⠿⣿⣿⣿⣿⣿⣿⠀⠛⣶⡴⠃⠀⠀⠀⠀⠀⠈⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡏            ║
+║            ⠀⠀⠀⠀⠀⢀⣤⣤⣄⠉⢀⣤⣾⣿⣿⣿⣿⣦⡀⠈⠙⠀⠈⠁⢀⣴⡟⠀⠀⠀⠀⠀⠀⠀⣦⣄⣀⣤⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃            ║
+║            ⠀⠀⠀⠀⢠⣿⣿⣿⣿⡀⢸⣿⣿⣿⣿⣿⣿⣿⣷⢠⣄⣀⠀⠀⡈⠙⠁⠱⡀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟⠀            ║
+║            ⠀⠀⠀⠀⠸⢿⣿⣿⣿⡇⢸⣿⣿⣿⣿⣿⣿⣿⣿⡇⣿⠻⠀⠀⠘⣄⠀⢀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠁⠀            ║
+║            ⠀⠀⠴⠿⠶⠶⣿⣿⡿⠃⢸⣿⣿⡿⠿⠿⠿⣿⣿⡇⠃⠀⠀⠀⠀⠈⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⣶⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⠀⠀⢀⣀⣴⣤⣀⣠⣤⣴⡆⠀⠀⣬⠄⠀⠀⠀⠀⠀⣄⠀⠀⠀⠀⠀⠀⠀⠀⢀⣦⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃⠀⠀⠀            ║
+║            ⠀⣀⡀⠀⠀⠀⠘⢿⣿⣿⣿⣿⣿⣿⡿⠁⣠⠂⠋⠀⠀⠀⠀⠀⣰⣿⠀⠀⠀⠀⠀⠀⠀⠀⠸⣿⠀⢴⣿⣿⣿⣿⣿⣿⣿⣿⡿⠁⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠉⠁⠒⠒⠠⠽⠿⠿⣿⣿⣿⣡⡾⠃⠀⠀⠀⠀⠀⢠⣾⣿⡟⣀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢷⣦⣬⡙⢿⣿⣿⣿⣿⠟⠁⠀⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠉⠉⢀⣩⠟⠁⠠⢶⣴⣶⡾⢃⣾⡝⢿⣵⣿⠁⠀⡄⣷⣦⣄⠀⠀⠀⠀⢿⣿⣷⡈⣿⣿⡿⠃⠀⠀⠀⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡴⠟⠁⠀⢀⣴⣿⣿⠟⣡⣾⣿⣷⡈⠿⠃⠀⠀⡇⣿⣿⣿⣿⣦⠄⠀⠈⣿⣿⣇⠻⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⠀⠀⠀⠤⠚⠉⠀⠀⠀⣴⣿⣿⣿⣿⣟⡛⠛⠻⠟⠃⠀⠀⠀⢀⡇⠟⠛⣛⣻⣿⣶⣶⣶⡼⠛⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀            ║
+║            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀            ║
+║            ⠀⣿⣿⠀⠀⣿⣿⠀⣤⣿⣿⣿⣿⣤⠀⣿⣿⣤⠀⣿⣿⠀⣿⣿⠀⠀⣿⣿⠀⣿⣿⣤⠀⠀⣤⣿⣿⠀⣤⣿⣿⣿⣿⣤⠀⣿⣿⣤⠀⣿⣿⠀            ║
+║            ⠀⣿⣿⣤⣤⣿⣿⠀⣿⣿⠀⠀⣿⣿⠀⣿⣿⣿⣤⣿⣿⠀⣿⣿⠀⠀⣿⣿⠀⣿⣿⠛⣿⣿⠛⣿⣿⠀⣿⣿⠀⠀⣿⣿⠀⣿⣿⣿⣤⣿⣿⠀            ║
+║            ⠀⣿⣿⠛⠛⣿⣿⠀⣿⣿⣿⣿⣿⣿⠀⣿⣿⠀⣿⣿⣿⠀⣿⣿⠀⠀⣿⣿⠀⣿⣿⠀⠀⠀⠀⣿⣿⠀⣿⣿⣿⣿⣿⣿⠀⣿⣿⠀⣿⣿⣿⠀            ║
+║            ⠀⣿⣿⠀⠀⣿⣿⠀⣿⣿⠀⠀⣿⣿⠀⣿⣿⠀⠀⣿⣿⠀⠛⣿⣿⣿⣿⠛⠀⣿⣿⠀⠀⠀⠀⣿⣿⠀⣿⣿⠀⠀⣿⣿⠀⣿⣿⠀⠀⣿⣿⠀            ║
+║                                                                            ║
+║ Program file       Hanuman_HSTS.py                                         ║
+║ Run started        2026-12-28 12:23:51 +0700                               ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+ -------------------------------------------------------------------------------
+                     2. JOB INITIALIZATION AND INPUT SUMMARY
+ -------------------------------------------------------------------------------
+ RUN| Input file 03_MeCHO_MeNH2/Baboon_runs/20261228_122220_617846/rates/rs_05-int_01/hanuman.inp
+ RUN| RS source                                                        freq.json
+ RUN| RS energy 03_MeCHO_MeNH2/Baboon_runs/20261228_122220_617846/rates/rs_05-int_01/rs_05.freq.json
+ RUN| RS frequencies 03_MeCHO_MeNH2/Baboon_runs/20261228_122220_617846/rates/rs_05-int_01/rs_05.freq.json
+ RUN| RS mode selection                                             dlf, nzero=6
+ RUN| TS source                                                        freq.json
+ RUN| TS energy 03_MeCHO_MeNH2/Baboon_runs/20261228_122220_617846/rates/rs_05-int_01/ts.freq.json
+ RUN| TS frequencies 03_MeCHO_MeNH2/Baboon_runs/20261228_122220_617846/rates/rs_05-int_01/ts.freq.json
+ RUN| TS mode selection                                             dlf, nzero=6
+ RUN| PD source                                                        freq.json
+ RUN| PD energy 03_MeCHO_MeNH2/Baboon_runs/20261228_122220_617846/rates/rs_05-int_01/int_01.freq.json
+ RUN| PD frequencies 03_MeCHO_MeNH2/Baboon_runs/20261228_122220_617846/rates/rs_05-int_01/int_01.freq.json
+ RUN| PD mode selection                                             dlf, nzero=6
+ RUN| Temperatures [K]                                       5, 283.15 to 343.15
+ RUN| Standard pressure [atm]                                                  1
+ RUN| Translation/rot.                                                  Included
+ RUN| Wigner tunneling                                                       Off
+ RUN| TS validation                                                       strict
+ RUN| Plots                                                                  Off
+
+ -------------------------------------------------------------------------------
+                        3. CITATIONS AND EXECUTION SUMMARY
+ -------------------------------------------------------------------------------
+  Rate theory        H. Eyring, J. Chem. Phys. 3, 107-115 (1935)
+                     DOI 10.1063/1.1749604
+  Thermochemistry    K. K. Irikura, Essential Statistical Thermodynamics (1998)
+                     https://cccbdb.nist.gov/thermox.asp
+  Reaction path      K. Fukui, J. Phys. Chem. 74, 4161-4163 (1970)
+                     DOI 10.1021/j100717a029
+  GFN2-xTB           C. Bannwarth et al., J. Chem. Theory Comput. 15, 1652-1671
+                     (2019), DOI 10.1021/acs.jctc.8b01176
+  DL-FIND            J. Kastner et al., J. Phys. Chem. A 113,
+                     11856-11865 (2009), DOI 10.1021/jp9028968
+  Implementation     DL-FIND, dlf_qts.f90, routine dlf_htst_rate
+  Requested          Species thermodynamics, forward rate, reverse rate, equilibrium constant
+  Calculation grid   5 temperature(s) x 1 pressure(s) = 5 state point(s)
+
+ -------------------------------------------------------------------------------
+                                  4. CALCULATION
+ -------------------------------------------------------------------------------
+ CHECK| RS, 0 imaginary mode(s)                                             PASS
+ CHECK| TS, 1 imaginary mode(s) (-1456.24 cm^-1)                            PASS
+ CHECK| PD, 0 imaginary mode(s)                                             PASS
+ CHECK| Stationary points                                              VALIDATED
+
+ THERMO| Reactant (RS)
+ THERMO| Electronic energy [hartree]                              -17.9629862330
+ THERMO| Modes read = 42, used = 36, imaginary = 0
+ THERMO| Mass [amu]                                                       75.111
+ THERMO| Moments of inertia [amu bohr^2]               235.370  567.889  712.763
+ THERMO| Symmetry number                                                     1.0
+ THERMO| S rotation, 298.15 K, 1 atm [J/mol/K]                            109.02
+ THERMO| S translation, 298.15 K, 1 atm [J/mol/K]                         162.61
+ THERMO| Shape                                                         nonlinear
+
+ THERMO| Transition state (TS)
+ THERMO| Electronic energy [hartree]                              -17.9388779441
+ THERMO| Modes read = 42, used = 35, imaginary = 1
+ THERMO| Imaginary frequency [cm^-1]                                    i1456.24
+ THERMO| Mass [amu]                                                       75.111
+ THERMO| Moments of inertia [amu bohr^2]               228.638  502.543  643.010
+ THERMO| Symmetry number                                                     1.0
+ THERMO| S rotation, 298.15 K, 1 atm [J/mol/K]                            107.97
+ THERMO| S translation, 298.15 K, 1 atm [J/mol/K]                         162.61
+ THERMO| Shape                                                         nonlinear
+
+ THERMO| Product (PD)
+ THERMO| Electronic energy [hartree]                              -17.9988589864
+ THERMO| Modes read = 42, used = 36, imaginary = 0
+ THERMO| Mass [amu]                                                       75.111
+ THERMO| Moments of inertia [amu bohr^2]               227.767  490.074  646.012
+ THERMO| Symmetry number                                                     1.0
+ THERMO| S rotation, 298.15 K, 1 atm [J/mol/K]                            107.87
+ THERMO| S translation, 298.15 K, 1 atm [J/mol/K]                         162.61
+ THERMO| Shape                                                         nonlinear
+
+ RATE|     T [K]   P [atm]   Forward ΔG‡ [kJ/mol]   Forward k [s^-1]   Reverse k [s^-1]
+ RATE|    283.15         1                 56.784         1.9757e+02         7.2051e-15
+ RATE|    298.15         1                 57.122         6.1087e+02         1.6253e-13
+ RATE|    313.15         1                 57.468         1.6938e+03         2.7205e-12
+ RATE|    328.15         1                 57.822         4.2755e+03         3.5201e-11
+ RATE|    343.15         1                 58.184         9.9475e+03         3.6419e-10
+
+ -------------------------------------------------------------------------------
+                           5. FINAL PROPERTIES IN BRIEF
+ -------------------------------------------------------------------------------
+ RESULT| Reference temperature [K]                                        298.15
+ RESULT| Calculated temperature [K]                                       298.15
+ RESULT| Pressure [atm]                                                        1
+ RESULT| Forward ΔG‡ [kJ/mol]                                             57.122
+ RESULT| Forward k [s^-1]                                             6.1087e+02
+ RESULT| Reverse ΔG‡ [kJ/mol]                                            146.024
+ RESULT| Reverse k [s^-1]                                             1.6253e-13
+ RESULT| Reaction ΔG [kJ/mol]                                            -88.902
+ RESULT| Equilibrium K                                                3.7585e+15
+ RESULT| Thermodynamics 03_MeCHO_MeNH2/Baboon_runs/20261228_122220_617846/rates/rs_05-int_01/thermo.dat
+ RESULT| Kinetics and fits 03_MeCHO_MeNH2/Baboon_runs/20261228_122220_617846/rates/rs_05-int_01/kinetic.dat
+
+ -------------------------------------------------------------------------------
+                                      TIMING
+ -------------------------------------------------------------------------------
+ TIMING| total [s]                                                          0.86
+
+ *******************************************************************************
+ ***                          PROGRAM ENDED NORMALLY                         ***
+ *******************************************************************************

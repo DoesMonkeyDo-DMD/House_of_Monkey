@@ -1,0 +1,18 @@
+{
+  "method": "L-BFGS",
+  "fixed_solute_atoms": 17,
+  "rigid_water": false,
+  "force_tolerance_kJ_mol_nm": 10.0,
+  "max_iterations": 2000,
+  "constraint_tolerance": 1e-05,
+  "initial_energy_kJ_mol": 25424.581116339064,
+  "converged": true,
+  "reported_iterations": 982,
+  "final_energy_kJ_mol": -14132.168315775967,
+  "projected_force_rms_kJ_mol_nm": 2.87658787257253,
+  "max_constraint_error": 0.0,
+  "configuration": "optimized.xyz",
+  "state": "optimized_state.xml",
+  "system": "system.xml",
+  "configuration_sha256": "163c6ffde00211dc694ea51f20304bda06ad8012a57c341a24d2e2f02f01204a"
+}

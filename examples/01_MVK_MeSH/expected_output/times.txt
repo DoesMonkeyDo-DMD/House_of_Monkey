@@ -1,0 +1,3 @@
+BABOON exit 0 after 156 s
+RATES exit 0 after 58 s
+DONE

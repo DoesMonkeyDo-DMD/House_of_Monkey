@@ -1,0 +1,1 @@
+This TS leads to another structure 128.1 kJ/mol below it, not to RS or PD (compared with RS: formed C10-C29, O16-H30, broken N23-H30; compared with PD: formed C10-C29, broken C10-N23). The reaction has more than one step, and each step needs its own TS. No rate files were written

@@ -1,0 +1,20 @@
+=== pd_02-pd_03: done
+TS: 1 imaginary mode, -527.6 cm-1; moved 0.00 A from the guess
+PD: minimum, 166.9 kJ/mol below the TS
+RS: minimum, 257.2 kJ/mol below the TS
+Barrier 257.2 forward, 166.9 reverse, reaction 90.3 kJ/mol (electronic)
+Written to 01_MVK_MeSH/Baboon_runs/20261228_122220_632247/rates/pd_02-pd_03
+=== rs_02-pd_01: done
+TS: 1 imaginary mode, -1321.6 cm-1; moved 0.00 A from the guess
+RS: minimum, 114.8 kJ/mol below the TS
+PD: minimum, 217.6 kJ/mol below the TS
+Barrier 114.8 forward, 217.6 reverse, reaction -102.9 kJ/mol (electronic)
+Written to 01_MVK_MeSH/Baboon_runs/20261228_122220_632247/rates/rs_02-pd_01
+=== rs_05-pd_01: done
+TS: 1 imaginary mode, -336.6 cm-1; moved 0.00 A from the guess
+PD: minimum, 235.2 kJ/mol below the TS
+RS: minimum, 134.1 kJ/mol below the TS
+Barrier 134.1 forward, 235.2 reverse, reaction -101.1 kJ/mol (electronic)
+Written to 01_MVK_MeSH/Baboon_runs/20261228_122220_632247/rates/rs_05-pd_01
+
+3 of 3 steps have rates, in 01_MVK_MeSH/Baboon_runs/20261228_122220_632247/rates

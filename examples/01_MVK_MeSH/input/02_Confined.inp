@@ -1,0 +1,24 @@
+# methyl vinyl ketone + methanethiol, moving near each other in ethanol. A short test, not a scientific result.
+# First run 01_Baboon.inp. Then write the name of its run folder in both places marked <run>.
+# Needs AmberTools.
+! Import Sol(Ethanol) PARAM
+
+%import
+    Source "Baboon_runs/<run>"
+    Pose "RS_B2_A1"
+end
+
+%sol
+    Edge 36              # angstrom
+end
+
+%Caesar
+    Mode Confined
+    Shapes "Baboon_runs/<run>"
+    Runs 2               # for a real study: 8 or more
+    MaxTime 1            # ps. For a real study: 500 or more
+end
+
+%pal
+    nprocs 4             # two cores for each run
+end

@@ -1,0 +1,9 @@
+start,end,decision,reason,bond_changes,H_jump_A,direction_deg,survey_peak_kJ,edits
+rs,int_01,rejected,H must jump between atoms 4.9 A apart (limit 3.5); needs a proton shuttle such as solvent or a second amine,3,4.888271369240927,0.0,,13-1=1 13-17=0 1-2=1 2-3=2 3-5=1 5-17=1
+rs_01,pd_02,accepted,,3,2.687856213124157,29.120512045424864,281.6519509142672,13-3=1 13-17=0 3-5=1 5-17=1
+rs_02,pd_01,accepted,,3,2.804177764965304,18.491406485199814,374.00235139816505,13-1=1 13-17=0 1-2=1 2-17=1
+rs,pd_03,rejected,6 bonds change at once (limit 3); not an elementary step,6,,,,
+int_01,pd_02,side branch,"Possible step, but it is not part of a complete accepted path to a product",2,0.0,30.026857212849443,422.45741176898446,3-13=1 1-2=2 1-13=0 2-3=1
+int_01,pd_01,side branch,"Possible step, but it is not part of a complete accepted path to a product",2,2.3594469890719747,26.356203808366978,395.4308591486333,2-17=1 2-3=1 3-5=2 5-17=0
+int_01,pd_03,rejected,5 bonds change at once (limit 3); not an elementary step,5,,,,
+pd_02,pd_03,accepted,,3,2.4269902047014984,17.558043667841638,669.6616669316427,5-10=1 3-4=2 3-5=0 4-10=0

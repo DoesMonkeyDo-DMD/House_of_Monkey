@@ -1,0 +1,12 @@
+start,end,decision,reason,bond_changes,H_jump_A,direction_deg,survey_peak_kJ,edits
+rs_03,int_01,accepted,,3,2.3015466745569184,25.95238159433911,398.55881469925225,20-2=1 20-24=0 2-3=1 3-24=1
+rs,pd_01,rejected,4 bonds change at once (limit 3); not an elementary step,4,,,,
+rs,pd_04,rejected,6 bonds change at once (limit 3); not an elementary step,6,,,,
+rs,pd_02,rejected,6 bonds change at once (limit 3); not an elementary step,6,,,,
+rs,pd_05,rejected,6 bonds change at once (limit 3); not an elementary step,6,,,,
+rs,pd_03,rejected,6 bonds change at once (limit 3); not an elementary step,6,,,,
+int_01,pd_01,accepted,,3,2.330130107554216,12.459766508828151,300.63519901240943,4-24=1 2-3=2 2-4=0 3-24=0
+int_01,pd_04,rejected,"pd_04 is pd_01 with one H in another place, and 114.3 kJ/mol less stable",3,2.333487367655571,23.389424505616294,537.3945289551048,4-11=1 1-2=2 1-11=0 2-4=0
+int_01,pd_02,rejected,"pd_02 is pd_01 with one H in another place, and 51.1 kJ/mol less stable",3,2.3255103114381144,22.757952568114835,421.60119641412166,4-25=1 2-4=0 2-20=2 20-25=0
+int_01,pd_05,rejected,"pd_05 is pd_03 with one H in another place, and 55.9 kJ/mol less stable",3,2.424221839894832,16.633059414895147,511.5129918300954,3-13=1 1-2=2 1-13=0 2-3=0
+int_01,pd_03,accepted,,3,2.3333399446794325,17.5856956363344,617.6767763155221,3-25=1 2-3=0 2-20=2 20-25=0

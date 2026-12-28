@@ -1,0 +1,11 @@
+state,energy_kJ,total_energy_kJ,name,SMILES,byproduct,source
+rs_01,0.00,-97018.6486,"A.B complex, B:2 facing A:2",,,
+rs_02,0.87,-97017.7835,"A.B complex, B:2 facing A:2",,,
+rs_03,2.98,-97015.6656,"A.B complex, B:2 facing A:2, rebuilt from the adduct",,,
+rs_04,4.93,-97013.7164,"A.B complex, B:2 facing A:2",,,
+int_01,-39.24,-97057.8897,tetrahedral adduct at A:2,CNC(C)(O)Oc1ccccc1,,known rule
+pd_01,-65.66,-97084.3120,amidation at A:2,CNC(C)=O.Oc1ccccc1,CNC(C)=O,known rule
+pd_02,-14.59,-97033.2372,loss of CN=C(C)O from int_01,CN=C(C)O.Oc1ccccc1,CN=C(C)O,guess
+pd_03,11.85,-97006.7951,loss of water from int_01,CN=C(C)Oc1ccccc1.O,water,guess
+pd_04,48.68,-96969.9693,loss of C=C(O)NC from int_01,C=C(O)NC.Oc1ccccc1,C=C(O)NC,guess
+pd_05,67.74,-96950.9044,loss of water from int_01,C=C(NC)Oc1ccccc1.O,water,guess

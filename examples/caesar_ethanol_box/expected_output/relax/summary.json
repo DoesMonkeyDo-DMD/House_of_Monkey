@@ -1,0 +1,16 @@
+{
+  "seed": 43,
+  "steps": 500,
+  "dt_fs": 1,
+  "temperature_K": 298.15,
+  "ensemble": "fixed-solute NVT",
+  "equilibrated": false,
+  "initial": 25424.581116339064,
+  "minimized": -14132.168315775967,
+  "optimization": "optimization.json",
+  "initial_configuration": "optimized.xyz",
+  "trajectory": "system-pos.xyz",
+  "xyz_interval": 50,
+  "xyz_frames": 11,
+  "final": -7698.038994848714
+}

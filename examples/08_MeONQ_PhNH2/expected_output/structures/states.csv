@@ -1,0 +1,24 @@
+state,energy_kJ,total_energy_kJ,name,SMILES,byproduct,source
+rs_01,0.00,-155305.0805,"A.B complex, B:1 facing A:10",,,
+rs_02,0.09,-155304.9882,"A.B complex, B:1 facing A:10",,,
+rs_03,3.66,-155301.4218,"A.B complex, B:1 facing A:10, rebuilt from the adduct",,,
+rs_04,4.77,-155300.3137,"A.B complex, B:1 facing A:10, rebuilt from the adduct",,,
+rs_05,6.00,-155299.0794,"A.B complex, B:1 facing A:13, rebuilt from the adduct",,,
+rs_06,9.46,-155295.6237,"A.B complex, B:1 facing A:13",,,
+rs_07,12.10,-155292.9793,"A.B complex, B:1 facing A:9",,,
+rs_08,12.11,-155292.9690,"A.B complex, B:1 facing A:9, rebuilt from the adduct",,,
+rs_09,12.60,-155292.4790,"A.B complex, B:1 facing A:9",,,
+rs_10,12.69,-155292.3928,"A.B complex, B:1 facing A:9",,,
+rs_11,13.34,-155291.7399,"A.B complex, B:1 facing A:13, rebuilt from the adduct",,,
+rs_12,14.56,-155290.5231,"A.B complex, B:1 facing A:9, rebuilt from the adduct",,,
+rs_13,16.29,-155288.7908,"A.B complex, B:1 facing A:10, rebuilt from the adduct",,,
+rs_14,31.70,-155273.3763,"A.B complex, B:1 facing A:13, rebuilt from the adduct",,,
+int_01,-58.35,-155363.4326,tetrahedral adduct at A:10,COC1=CC(=O)c2ccccc2C1(O)Nc1ccccc1,,known rule
+int_02,-42.47,-155347.5549,keto adduct at A:13,COC1(Nc2ccccc2)CC(=O)c2ccccc2C1=O,,known rule
+int_03,-24.74,-155329.8172,enol adduct at A:13,COC1(Nc2ccccc2)C=C(O)c2ccccc2C1=O,,known rule
+int_04,-21.22,-155326.3010,tetrahedral adduct at A:9,COC1=CC(O)(Nc2ccccc2)c2ccccc2C1=O,,known rule
+pd_01,-23.81,-155328.8882,vinylogous_substitution at A:13,CO.O=C1C=C(Nc2ccccc2)C(=O)c2ccccc21,methanol,known rule
+pd_02,-11.03,-155316.1086,imine_condensation at A:10,COC1=CC(=O)c2ccccc2C1=Nc1ccccc1.O,water,known rule
+pd_03,2.77,-155302.3102,imine_condensation at A:9,COC1=CC(=Nc2ccccc2)c2ccccc2C1=O.O,water,known rule
+pd_04,5.08,-155300.0011,loss of methanol from int_03,CO.O=C1C(=Nc2ccccc2)C=C(O)c2ccccc21,methanol,guess
+pd_05,29.23,-155275.8553,loss of methanol from int_02,CO.O=C1CC(=Nc2ccccc2)C(=O)c2ccccc21,methanol,guess

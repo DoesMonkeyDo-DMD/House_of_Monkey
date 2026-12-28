@@ -1,0 +1,24 @@
+{
+ "imaginary_cm1": -308.41990879894763,
+ "ts_rmsd_from_guess_A": 0.002018807813979089,
+ "forward_barrier_kJ": 187.49224134330973,
+ "reverse_barrier_kJ": 159.0052160192274,
+ "reaction_kJ": 28.48702532408233,
+ "RS_rmsd_from_baboon_A": 0.9818754878293975,
+ "RS_energy_vs_baboon_kJ": -4.488851135029483,
+ "PD_rmsd_from_baboon_A": 0.1228246997399066,
+ "PD_energy_vs_baboon_kJ": -1.059739497892429,
+ "start": "int_04",
+ "end": "pd_03",
+ "method": "GFN2-xTB",
+ "solvent": "ethanol",
+ "source": {
+  "folder": "08_MeONQ_PhNH2/Baboon_runs/20261228_122220_620672/neb/int_04-pd_03",
+  "path_medium": "ALPB ethanol",
+  "sha256": {
+   "int_04.xyz": "421298e5f9c5d982bc9f203f8cd2cd0bc727842bc75e77de836ca3eec4ba8f69",
+   "ts.xyz": "a78ab0f798dbd75c9167b52a2a778d23d194c0fc0fb39e26170e6a9089b606c0",
+   "pd_03.xyz": "5a78c71314ccb4d906fdcb88964b42fc9161aa9b53438fa329c39f74be509779"
+  }
+ }
+}

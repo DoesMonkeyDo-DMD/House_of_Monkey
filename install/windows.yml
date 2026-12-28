@@ -1,0 +1,13 @@
+# Libraries of House of Monkey on Windows. install.cmd puts them in the folder "library".
+channels: [conda-forge, nodefaults]
+dependencies:
+  - python=3.13
+  - numpy=2.5
+  - libblas=*=*openblas
+  - scipy=1.18
+  - ase=3.30
+  - rdkit=2026.09.3
+  - tblite-python=0.8.0
+  - openmm=8.6.1
+  - matplotlib-base=3.11
+  - xtb=6.8.0

@@ -1,0 +1,9 @@
+neb,start,end,decision,status,reason,start_kJ,end_kJ,ts_kJ,barrier_kJ,reverse_kJ,imaginary_cm1,edits,attempts
+rs_04-int_01,rs_04,int_01,accepted,confirmed,,4.77,-42.60,116.04,111.28,158.64,-1514.35,23-10=1 23-31=0 10-16=1 16-31=1,3
+rs_05-int_02,rs_05,int_02,accepted,another_step,"This TS leads to another structure 267.6 kJ/mol below it, not to rs_05 or int_02 (compared with rs_05: formed C4-C13, C10-N23, C14-H30, broken C4-C10, N23-H30; compared with int_02: formed C4-C13, C10-N23, broken C4-C10, C13-N23). The reaction has more than one step, and each step needs its own TS.",6.00,-35.46,192.42,186.49,227.85,,23-13=1 23-30=0 13-14=1 14-30=1,3
+rs_08-int_04,rs_08,int_04,accepted,confirmed,,12.11,-18.59,139.75,127.63,158.33,-1622.34,23-9=1 23-30=0 9-18=1 18-30=1,3
+int_01-pd_02,int_01,pd_02,accepted,confirmed,,-58.35,-11.03,164.88,223.23,175.90,-1115.64,16-31=1 10-16=0 10-23=2 23-31=0,1
+int_02-int_03,int_02,int_03,accepted,confirmed,,-42.47,-27.37,217.51,259.98,244.87,-2082.76,18-31=1 9-14=2 9-18=1 14-31=0,2
+int_02-pd_01,int_02,pd_01,accepted,confirmed,,-42.47,162.89,239.06,281.54,76.17,-1691.66,17-31=1 13-14=2 13-17=0 14-31=0,2
+int_03-int_04,int_03,int_04,accepted,confirmed,,-24.74,-24.81,127.50,152.23,152.31,-132.63,9-23=1 9-14=1 13-14=2 13-23=0,1
+int_04-pd_03,int_04,pd_03,accepted,confirmed,,-21.22,3.91,161.79,183.01,157.88,-308.48,18-31=1 9-18=0 9-23=2 23-31=0,1

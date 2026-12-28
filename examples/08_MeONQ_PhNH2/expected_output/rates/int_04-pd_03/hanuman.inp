@@ -1,0 +1,16 @@
+! HTST RRHO STRICT
+
+%species
+    RS "int_04.freq.json"
+    TS "ts.freq.json"
+    PD "pd_03.freq.json"
+end
+
+%thermo
+    Temperatures 283.15 298.15 313.15 328.15 343.15
+end
+
+%output
+    Thermo "thermo.dat"
+    kinetic "kinetic.dat"
+end
