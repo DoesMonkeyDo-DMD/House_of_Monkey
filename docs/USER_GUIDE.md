@@ -1,4 +1,4 @@
-# House of Monkey 1.0: user guide
+# House of Monkey 1.1: user guide
 
 House of Monkey follows a chemical reaction from two molecules to rates.
 
@@ -62,7 +62,7 @@ end
 |---|---|
 | `report/summary.txt` | the result: read this first |
 | `structures/` | `rs_01.xyz` (A and B together), `int_01.xyz` (intermediate), `pd_01.xyz` (product); 01 has the lowest energy |
-| `neb/neb.csv` | every path: status, TS energy, barrier |
+| `neb/neb.csv` | every path: status, TS energy, barrier; `note` = a path end more than 10 kJ/mol above the lowest shape of its state, and the barrier from that lowest shape |
 | `neb/rs_01-int_01/` | one path: `path.xyz`, `ts.xyz` (confirmed) or `ts_guess.xyz` (not confirmed) |
 | `rates/rs_01-int_01/` | after `monkey rates`: frequencies, `thermo.dat`, `kinetic.dat` |
 | `baboon.out` | everything that was printed |
@@ -133,10 +133,13 @@ state `rs_01`.
 - Baboon can miss the lowest shape of a molecule. In a test with acetaldehyde + methylamine, the best intermediate it saved was about 3 kJ/mol above
   the lowest one. Barriers counted from such a state are too low by the same amount.
 - The rate of a step starts from the shape next to its TS, which can lie higher than the lowest shape. Then the rate is too fast.
-  `RS_energy_vs_baboon_kJ` in `rates/<step>/report.json` shows how much higher. Above about 3 kJ/mol, count the barrier from the lowest shape.
+  `RS_energy_vs_baboon_kJ` in `rates/<step>/report.json` shows how much higher. Above 3 kJ/mol, `monkey rates` prints a warning
+  with the barrier from Baboon's start of the step. If `structures/states.csv` has a lower shape of that state, count from the lowest one.
 - Baboon finds only reactions that its rules know, plus the loss of small molecules. "Not found" does not mean "impossible".
 - Closed-shell molecules only: no radicals.
 - A small molecule in ALPB can end with "did not converge". Another start orientation can help.
+- ALPB adds one fixed value to each calculation (THF 14, ethanol 9, water 2.8 kJ/mol). A barrier counted from n separate molecules (with helper
+  molecules, for example) is (n - 1) times this value lower than without it. Report both numbers. A barrier counted from the complex is not affected.
 
 ## If something fails
 

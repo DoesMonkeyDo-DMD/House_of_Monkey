@@ -9,10 +9,28 @@ missing there, it runs now.
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import csv
+import json
 import os
 from pathlib import Path
 import subprocess
 import sys
+
+
+HIGH_START = 3.     # kJ/mol, the limit named in docs/USER_GUIDE.md
+
+
+def start_note(out):
+    """A rate counted from a shape well above Baboon's start of the step is too fast. The rate itself stays as it is."""
+    try:
+        report = json.loads((out/"report.json").read_text(encoding="utf8"))
+        above, barrier = float(report["RS_energy_vs_baboon_kJ"]), float(report["forward_barrier_kJ"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return ""
+    if not above > HIGH_START:
+        return ""
+    return (f"\nWARNING: the rate starts from a shape {above:.1f} kJ/mol above Baboon's start of this step, so it is too "
+            f"fast. Barrier without zero-point energy: {barrier:.1f} kJ/mol from this shape, {barrier+above:.1f} from "
+            "Baboon's start.")
 
 
 def call(folder, *words):
@@ -27,7 +45,7 @@ def step(run, name):
     """Returns (rates were written, text)."""
     out = run/"rates"/name
     if (out/"kinetic.dat").is_file():
-        return True, f"=== {name}: already there, skipped"
+        return True, f"=== {name}: already there, skipped"+start_note(out)
     if (out/"hanuman.inp").is_file():      # saddle.py writes this file last: the TS part is complete
         text = "The TS was finished before; only Hanuman was missing."
     elif out.exists():
@@ -43,7 +61,7 @@ def step(run, name):
     (out/"hanuman.out").write_text(result, encoding="utf8")
     if code or not (out/"kinetic.dat").is_file():
         return False, f"=== {name}: Hanuman stopped with exit code {code}, see hanuman.out\n{text.strip()}"
-    return True, f"=== {name}: done\n{text.strip()}"
+    return True, f"=== {name}: done\n{text.strip()}"+start_note(out)
 
 
 def main():

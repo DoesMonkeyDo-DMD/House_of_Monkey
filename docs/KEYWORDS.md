@@ -1,4 +1,4 @@
-# House of Monkey 1.0: all keywords
+# House of Monkey 1.1: all keywords
 
 These names stay the same in every 1.x version. New ones may be added. Start with the [user guide](USER_GUIDE.md); most jobs need only a few keywords.
 

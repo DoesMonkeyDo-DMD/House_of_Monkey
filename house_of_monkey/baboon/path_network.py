@@ -31,8 +31,8 @@ from .output_writer import final_title, write_xyz
 from .neb_report import write_result
 from house_of_monkey.common.messages import advise
 from house_of_monkey.common.report import SILENT
-from .results_layout import (NEBS, arrange, describe_states, endpoint_states, neb_row, pair_name, rename_states, replace_codes,
-                             write_structures, write_table)
+from .results_layout import (NEB_TABLE, NEBS, arrange, describe_states, end_note, endpoint_states, neb_row, pair_name,
+                             rename_states, replace_codes, write_structures, write_table)
 
 ERRORS = (ValueError, RuntimeError, OSError, ArithmeticError, np.linalg.LinAlgError)
 PATHS = 'start end decision reason bond_changes H_jump_A direction_deg survey_peak_kJ edits'.split()
@@ -441,6 +441,8 @@ def report(nodes, steps, zero, results=None, helper_done=()):
                 lines.append(f'  {row.get("neb", row["id"]):<20} {kind}: TS at {row["peak_kJ"]-zero:.1f}, '
                              + barrier_text(row)
                              + (f' ({row["reason"]})' if row['status'] != 'confirmed' and row['reason'] else ''))
+                if row.get('note'):
+                    lines.append(f'      {row["note"]}')
                 if row['status'] == 'confirmed' and later_step(row):
                     lines.append('      one start shape, and one end shape for each H atom that can move, were tried; '
                                  'a lower TS may exist')
@@ -730,8 +732,9 @@ def run_mechanism(args):
             table = log.table('NEB', [('Done', '>7s'), ('CI-NEB', '>24s'), ('Status', '>14s'), ('Barrier [kJ/mol]', '10.2f')])
             for work in as_completed([pool.submit(calculate, job) for job in jobs]):
                 tries.append(work.result())
+                tries[-1]['note'] = end_note(tries[-1], nodes)
                 rows = best_rows(tries)
-                write_table(shared.nebs/'neb.csv', NEBS, neb_rows(sorted(tries, key=lambda r: r['id']), zero))
+                write_table(shared.nebs/'neb.csv', NEB_TABLE, neb_rows(sorted(tries, key=lambda r: r['id']), zero))
                 write_table(args.outdir/'steps.csv', STEPS, neb_rows(rows, zero))
                 last = tries[-1]
                 table.row(f'{len(tries)}/{len(jobs)}', last['id'], last['status'],
@@ -770,7 +773,7 @@ def run_mechanism(args):
         decisions = {r['id']: r['decision'] for r in rows}
         for row in tries:
             row['decision'] = decisions[row['step']]
-        write_table(shared.nebs/'neb.csv', NEBS, neb_rows(sorted(tries, key=lambda r: r['id']), zero))
+        write_table(shared.nebs/'neb.csv', NEB_TABLE, neb_rows(sorted(tries, key=lambda r: r['id']), zero))
     text = report(nodes, steps, zero, rows, {r['step'] for r in helper_out if r['part'] == 'step' and 'TS_G' in r})
     if with_helper:
         text += '\n'.join(['', 'STEPS WITH HELPER MOLECULES (upper estimates, kJ/mol from separate molecules)',

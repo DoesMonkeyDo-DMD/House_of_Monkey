@@ -30,6 +30,8 @@ from house_of_monkey.common.xyz import rename
 STATES = 'state energy_kJ total_energy_kJ name SMILES byproduct source'.split()
 NEBS = ('neb start end decision status reason start_kJ end_kJ ts_kJ barrier_kJ reverse_kJ '
         'imaginary_cm1 edits').split()
+NEB_TABLE = NEBS+['note']              # neb.csv only
+HIGH_END = 10.      # kJ/mol above the lowest shape of the state: only a note, no step is refused for it
 SAME_RMSD, SAME_ENERGY = .25, .5       # heavy atoms, angstrom; kJ/mol
 
 
@@ -160,6 +162,22 @@ def neb_row(row, zero):
                 reverse_kJ=number(row.get('reverse_kJ')), imaginary_cm1=number(row.get('imaginary_cm1')))
 
 
+def end_note(row, nodes):
+    """Says which end of a path lies far above the lowest shape of its state. Each rs is a shape of its own: no note.
+    With a TS it also gives the barrier from the lowest shape; the columns of the table stay as they are."""
+    found = []
+    for side, way, barrier in (('start', 'forward', 'forward_kJ'), ('end', 'reverse', 'reverse_kJ')):
+        code, energy = row.get(side), row.get(side+'_kJ')
+        lowest = nodes[code].get('energy') if code in nodes else None
+        if energy in (None, '') or lowest is None or energy-lowest <= HIGH_END:
+            continue
+        text = f'{side} {energy-lowest:.1f} kJ/mol above the lowest {code}'
+        if row.get('status') in ('confirmed', 'CI_candidate') and row.get(barrier) not in (None, ''):
+            text += f', {way} barrier from there {row[barrier]+energy-lowest:.1f}'
+        found.append(text)
+    return '; '.join(found)
+
+
 def pair_name(start, end, used):
     """Folder name of a CI-NEB; a repeated pair gets _try2, _try3 ..."""
     base = name = f'{start}-{end}'
@@ -266,7 +284,7 @@ def publish_pairs(root, endpoints, mol, elements, solvent, only=None, states=Non
         table.append(neb_row(dict(row, neb=name, start=start, end=end, decision='one step', start_kJ=e0,
                                   end_kJ=None if e0 is None else e0+de), zero))
         row.update(id=name, reactant_structure=start, product_structure=f'neb/{name}/{end}.xyz' if row['product_structure'] else '')
-    write_table(target/'neb.csv', NEBS, table)
+    write_table(target/'neb.csv', NEB_TABLE, table)
     write_table(source/'ranking.csv', fields, rows)
     lines = ['', 'ONE-STEP CI-NEB (TS guess only; not checked by frequencies)']
     for row in table:

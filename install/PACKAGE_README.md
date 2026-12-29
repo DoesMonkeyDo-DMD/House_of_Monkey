@@ -1,4 +1,4 @@
-# House of Monkey 1.0
+# House of Monkey 1.1
 
 From two molecules to reaction paths and rates: **Baboon** (shapes, products, CI-NEB), **Caesar** (A and B moving in a solvent box) and **Hanuman** (rates).
 
