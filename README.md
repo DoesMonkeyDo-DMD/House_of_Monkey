@@ -74,6 +74,27 @@ GFN2-xTB barriers can be wrong by tens of kJ/mol. Read the [limits](docs/USER_GU
 - [`examples`](./examples): Inputs and expected results
 - [`install`](./install): Installation help and lists of libraries
 
+# House of Monkey for Windows: version 1.1
+
+Not built, not published.
+
+## The fixed release
+v1.1 is the fixed release for v1.0, which gives a wrong G for linear molecules without a warning (user, 31 December).
+
+## New
+- A window (`open_window.cmd`): Baboon, Caesar, rates, structures in 3D, QM/MM NEB boxes, single point, Optimize, QM/MM OPT.
+- Box NEB: the reactant and product ends are relaxed to ORCA TightOpt (5e-5 largest gradient with a solvent shell).
+- Fixed since v1.0: see `.claude-notes/ACCEPTED_CHANGES.md` 1 to 13.
+
+## Experimental (marked so in the window)
+- QM/MM NEB page: no barrier and no rate from the box. Gate: one single point on one pair.
+- QM/MM OPT: CHECK NOT YET PROVEN (control C in a 44 A box not finished).
+
+## Not tested
+- A real Optimize, NEB or shape check started with the window's buttons.
+- Caesar Stop with real AmberTools (tried with `sleep`).
+- A fresh install of a Windows package with the window.
+
 House of Monkey is free software under the GNU LGPL, version 3 or later: [LICENSE](LICENSE), [COPYING](COPYING).
 
 [license-badge]: https://img.shields.io/badge/license-LGPL--3.0--or--later-blue
